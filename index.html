@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#030509">
+<link rel="icon" href="data:image/jpeg;base64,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">
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCACAAIADASIAAhEBAxEB/8QAHQABAAEEAwEAAAAAAAAAAAAAAAcBBQYIAgQJA//EADoQAAEDAwEFBQcDAAsAAAAAAAEAAgMEBREGBxIhMUEIEyJRYRQyUnGBkbEjocEWM0KDkqLC0dLh8f/EABoBAQEBAQADAAAAAAAAAAAAAAAFBAYCAwf/xAAxEQACAgEDAQcBBgcAAAAAAAAAAQIDBAUREjEGEyEiQVFxFBUyQlKh8GFikbHB0fH/2gAMAwEAAhEDEQA/APP9ERAEREAREQBERAEREAREQBERAEREAREQBERAERVwgKIq4TCAoirhMICiJhMIAirhMICiIiAIiIAiLkBwKA4q76f03ddU3COgs9BPW1j+IjhaTgdSTyA9TwWa7Odk9XrKpilrJPYrZ7z5XDJLRzIH7fNbZ6H0rbNOUjrTYqVtNSHG+4j9WpI/tSO6+g5DoOqr0aPdOKnb5U+nvsRc3W6cduuHmkQRpTsvS1obJqC/R0uD46agi7+RvoXEhoP3UjP7KWhoKPfNVqWSTHvGohbn5N7o/lTrarIyOJweGg5zk8Fi+0na3Y9llpgmuDTUV0+fZqGM4fJjPicTyb6rd9Fi1R3kuhLhn5t8uKezfokQ5dOyZp6KFktNerzAxzc5mjikwfLhurHJ+ynF3TpIdWFmDgNqKAtz9nldC9drvWFfO/2O3WqkpSeERhMhx5FxKt0faj1QWtbLbbTI0dBE5v8AqXpjLTH4Sjt8bm11asvGMk/nY6V07PNdQSlkWoLdNgczHI3P+VYtW7JbvSP3W1luk/vS38gLK6ntDV9XKZJrJRhx+B7gsfrdqntspkdbg0k5w2TK0KnRJL78l+/g8KbNajLayMWv4f8ATHqvQF5pAS6KB4HVk7D/ACrHX2uqtpAqYTGXcvED+Flkmu4pz46V/wDjCxq93UXScPa0tYOQJU3NowoRbx7G2VcazKk9ropFrREUo3hERAFd9O09PNcI3VfGnjO85vxeQVpCyXR9sddr3R0Tc7skmXkdAqmjwrllwlat4p77e5nypqFUpN7eBtHoeDv7bSiMOAmw9zWt6D3R8gOP19FNVmoWUj2vEYORnJ6krCtI0rLVSRvZH7jQA0jopJo4K6uFPJFDG2EN3gSOOMLrc/Jd1rm/U+c48VKTml1L3TRU8VNPPPJuRiMueegaOJP2XmttZ1pPr7Xd2vDi72Z0pjpo+kcLeDQPpxPqSvSmv1RpzSdFDJqK70Fvjqt4ROqpQ0PxzAz81jo2kbHmRkuvWlH4ycHujn9lzmXB3eVPY6rAkqHz477nmDglMFelNdr3ZJUStIuejyznxbEf4XVq9T7F6mHAuGjzLyx3cP8AxWJac/zIofaX8jPN9ML0M1PpzSraSN1u0/ZKnv2GSOWKlic1wx5gYWv2qdMWurD4ZrVRwH4oIWxuH1aAtsdBtlDnGSMT7RUqzupQe5rphDyV2v8AaHWavfTl28zmx3mFaFEsrlXJxl1RfhOM4qUejCIi8DyCIgQHIBTBshtAibLc5W+J3hjz5DmVEDAXODcZJOFsHpaBtDa6SAHd3GD7q5okN7XJ+hA7RXOGL3cfxf2J90lfIqh8UdTuiFoABPVTVZrjBI1zIsbjcbvqtXbE8SzwZd4N7iQeSlutv7bDpK/XGESPnpKCeeIZz4mxktx9cK7l1px5HJaZe+XA1C7TOvP6bbSKyGBwFvtANHC1py0uBy93zLvwFDH1X3m7+plfJK175JHFznHmSea+9DZ664VDIaene57zgdFyTpyMix8INt+yZ9Gr4U1pN+COtBTy1Dt2Jjnu54aMr6SUVTAMvgkGOpapw0hpGHS1A6SoEc1dNjeI4hvoFc56Y3yeO201AyWon8IaG/v6D1XfYXYTvMNXZVjhPr6bL5/yQZ9oI984VQ5RXqXfs9aonptB3mjncXsp6lopN/iGbwy8D0yM49Vz1HMJ5nyEjDuPALIRpii0NY6ezUb2zPYDJUTM918p4ux5ge6D1Az1WD3qub+pI8gRs4nyAWSqCxqODe+3qctl2/VZ8pwXgRFtBkDqumbw3mtcfpn/ANWGdFd9R3IXS6TzM/qgd1nyVoK4jLsVl0pI+iYdbrojB9diiIizmkIEQIDnE7cka7yIKm2yXRlVTxPY7IcOahBXuz6kqbPhrPHEDndJ4Kjp+VGiT5dGTdTwnlVpR6o2SslxZTNYXHICzWDVInjZSiEywvY5sjXHg5pGMfYrWen2oRwtAdQyEjyk4fhXOLbc+mAbFamnAxl8v/S6JanjbLlI42Wg50Z8q4/qicaHYLYLw108V2qKSN4LmxSQh/DPR2R+67T+zxpqlhknlv1eBHxO5A0HHpxUGQdozUNFD3NLS0sbBndDsu3flxXyuHaR1pXwNh72jYwfDAM/le+XaixeCue3wv8ARYr0/UHHaW39SfoNmVotre9ZVXSanY0Helc0Ej5bpWQTG0WGzyQ2mjigmnAEs293kkrfIuPIZHIYHDktSavbrriri7p133GEYxHE1v8ACx2q2g6lrOEt3qseQfjH2We7tM7Y8bJykvY9UtAy57+dLf8AfsbEap1Gyma909RHDC0HLn4HH081AurNZOuZfS0biKfk6TGC/wD2CxSquFVWvL6molmceOXvLvyuufVRM3VZ5C4w8EVNN0KrEfOb5S/QoXEqmURSC6EREAREQBERAEREAREQBERAEREAREQBERAEREAREQBERAEREAREQBERAEREAREQH//Z">
+<title>SIXX · Promotores</title>
+<style>
+:root{--bg:#030509;--card:#0b111c;--card2:#070c15;--line:#1a2638;--muted:#8696ad;--azul:#3988c1;--celeste:#5ea9e1;--soft:#a8d2f3;--hint:#0b1828}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 420px at 50% -180px,rgba(57,136,193,.24),transparent 70%) no-repeat,var(--bg);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;align-items:center;padding:20px 16px 40px;-webkit-text-size-adjust:100%}
+.wrap{max-width:440px;width:100%}
+.top{display:flex;align-items:center;justify-content:center;gap:12px;margin:2px 0 16px}
+.logo{width:52px;height:52px;border-radius:50%;border:1px solid #1f3a56;box-shadow:0 0 22px rgba(94,169,225,.38);display:block;flex:none}
+.marca{font-size:21px;font-weight:800;letter-spacing:7px;color:#e8f3fc;line-height:1}
+.sub{font-size:11px;letter-spacing:4px;color:var(--celeste);margin-top:6px;font-weight:600}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.tab{padding:9px 4px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:#9fb0c6;font-size:13px;line-height:1.25;cursor:pointer;font-family:inherit}
+.tab b{display:block;font-size:12px;font-weight:500;opacity:.85;margin-top:2px}
+.tab.on{background:linear-gradient(135deg,#2a6fa6,#3f93cf);color:#fff;border-color:#3f93cf}
+.bar{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:13px;margin:4px 2px 10px}
+.hint{font-size:13px;color:var(--soft);background:var(--hint);border:1px solid #13253a;border-radius:10px;padding:9px 12px;margin-bottom:12px;line-height:1.4}
+.card{background:var(--card);border:1px solid #131d2c;border-radius:18px;padding:20px}
+.card+.card{margin-top:12px}
+.user{font-weight:700;font-size:19px;word-break:break-word}
+.row{display:flex;gap:12px;align-items:center}
+.ini{width:46px;height:46px;border-radius:50%;background:#0f2236;color:#8cc4ee;border:1px solid #1f3a56;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;flex:none}
+.badge{display:inline-block;font-size:12px;padding:4px 9px;border-radius:999px;margin:8px 0 4px;background:#1a2638;color:#d5e2f0}
+.b-pend,.b-req{background:#5c1a1a;color:#fecaca}.b-sixx{background:#12345a;color:#bfe0fb}.b-geo{background:#5a3a0e;color:#fde68a}.b-mutuo{background:#113d2a;color:#bbf7d0;margin:0 0 0 8px}
+.prev{color:#a3b1c4;font-size:13px;margin:10px 0 14px;line-height:1.4;border-left:2px solid #24405e;padding-left:10px;word-break:break-word}
+.meta{color:#93a1b5;font-size:13px;margin:6px 0 14px;line-height:1.4}
+.msg{background:linear-gradient(135deg,#1c5a90,#2f7fbf);border-radius:14px;padding:14px;line-height:1.45;white-space:pre-wrap;word-break:break-word}
+.btn{display:block;width:100%;padding:14px;border:0;border-radius:12px;font-size:16px;margin-top:12px;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit;position:relative}
+.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);pointer-events:none}
+label.btn:focus-within{outline:2px solid var(--celeste);outline-offset:2px}
+.ok{background:var(--celeste);color:#04121f;font-weight:700}
+.skip{background:#152131;color:#c5d3e6}
+.link{background:transparent;color:#7f90a8;border:1px solid #1f2c40;font-size:14px;padding:11px;margin-top:10px}
+.mini{background:none;border:0;color:var(--celeste);font-size:13px;padding:8px 0 0;cursor:pointer;font-family:inherit;text-decoration:underline}
+.foto{height:142px;border-radius:12px;overflow:hidden;background:#0f1726;margin-bottom:14px;position:relative}
+.foto iframe{border:0;width:100%;height:560px;pointer-events:none;opacity:0;transition:opacity .25s;display:block}
+.foto.ok iframe{opacity:1}
+.foto .tx{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;padding:0 16px;text-align:center}
+.foto.ok .tx{display:none}
+.foto.nada{height:auto;background:transparent;margin-bottom:8px}
+.foto.nada .tx{position:static;justify-content:flex-start;padding:0;font-size:12px}
+label.lbl{display:block;font-size:14px;color:#dbe6f2;margin:0 0 8px;font-weight:600}
+input[type=text],textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:#fff;font-size:16px;font-family:inherit}
+textarea{min-height:132px;line-height:1.45;resize:vertical;display:block}
+input[type=text]:focus,textarea:focus{outline:2px solid var(--celeste);outline-offset:1px}
+.paso{font-size:12px;letter-spacing:1px;color:var(--celeste);text-transform:uppercase;margin:0 0 12px;font-weight:700}
+details{margin-top:14px;color:#c9d5e3;font-size:14px}
+summary{cursor:pointer;color:var(--soft)}
+ol{padding-left:20px;line-height:1.5;margin:10px 0 0}
+li{margin-bottom:6px}
+.nota{font-size:12px;color:#7d8ba0;line-height:1.45;margin:14px 0 0}
+.err{color:#fecaca;background:#3b1212;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:12px;line-height:1.4}
+.aviso{color:#fde68a;background:#2a1f0a;border:1px solid #4a3510;border-radius:12px;padding:11px 13px;font-size:14px;margin-bottom:12px;line-height:1.45}
+.prog{height:8px;background:#1a2638;border-radius:99px;overflow:hidden;margin:14px 0 8px}
+.prog i{display:block;height:100%;width:0;background:var(--celeste);transition:width .2s}
+.res{list-style:none;padding:0;margin:4px 0 0}
+.res li{display:flex;justify-content:space-between;border-bottom:1px solid #172233;padding:10px 0;font-size:15px;margin:0}
+.res li b{color:var(--soft)}
+.chico{font-size:12px;color:#7d8ba0;line-height:1.5;margin-top:12px}
+button:focus-visible,.btn:focus-visible,.tab:focus-visible,summary:focus-visible{outline:2px solid var(--celeste);outline-offset:2px}
+body.celu{padding:max(14px,env(safe-area-inset-top)) 14px max(28px,env(safe-area-inset-bottom))}
+body.celu .wrap{max-width:560px}
+body.celu .card{padding:18px}
+body.celu .user{font-size:21px}
+body.celu .msg{font-size:16px}
+body.celu .btn{padding:17px;font-size:17px}
+body.celu .tab{font-size:14px;padding:11px 4px}
+select,input[type=date],#q{width:100%;padding:12px;margin:6px 0;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:#fff;font-size:16px}.tabs{grid-template-columns:repeat(3,1fr)}.card{margin-bottom:12px}label.lbl{margin-top:10px}textarea{min-height:90px}
+</style></head><body>
+<div class="wrap"><header class="top"><img class="logo" alt="SIXX" src="data:image/jpeg;base64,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"><div><div class="marca">SIXX</div><div class="sub">PROMOTORES</div></div></header><div id="app"></div></div>
+<script>
+"use strict";
+// ===================== CONFIGURACIÓN =====================
+const MODO = (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) ? "celu" : "compu"; // versión para el link: se adapta sola // "compu" (Instagram web) o "celu" (app de Instagram)
+// Para cada fecha nueva, cambiá solo esta línea:
+const EVENTO = "Este sábado 14";
+function mensaje(promotor, persona) {
+  return (persona ? "¡Hola " + persona + "!" : "¡Hola!") +
+    " ¿Cómo estás? 💙 Soy " + promotor + ", de SIXX. " + EVENTO +
+    " volvemos y tenemos unas promos activas. ¿Te paso la info?";
+}
+const DIAS_RECIENTE = 7; // no muestra chats donde le escribiste hace menos de estos días
+// ==========================================================
+
+const app = document.getElementById("app");
+const $ = id => document.getElementById(id);
+document.body.classList.add(MODO);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const PRE = "sxp_";
+// Se guarda en el navegador; si el navegador no deja guardar, igual funciona mientras la pestaña esté abierta.
+const MEM = {};
+function lee(k, d) { if (k in MEM) return MEM[k]; try { const v = localStorage.getItem(PRE + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+function guarda(k, v) { MEM[k] = v; try { localStorage.setItem(PRE + k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+function borraTodo() { Object.keys(MEM).forEach(k => delete MEM[k]); try { Object.keys(localStorage).filter(k => k.indexOf(PRE) === 0).forEach(k => localStorage.removeItem(k)); } catch (e) {} }
+function hoyK() { const d = new Date(); return "hoy_" + d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function sumar(k) { guarda(k, (+lee(k, 0) || 0) + 1); }
+function fmt(ts) { if (!ts || ts < 0) return ""; const d = new Date(ts); return String(d.getDate()).padStart(2, "0") + "/" + String(d.getMonth() + 1).padStart(2, "0") + "/" + String(d.getFullYear()).slice(2); }
+function corto(s, n) { s = String(s || "").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1) + "…" : s; }
+
+// ---------- fechas de la descarga ("Oct 30, 2025 10:07 pm", "30 oct 2025, 22:07", etc.) ----------
+const MESES = { jan: 0, ene: 0, feb: 1, fev: 1, mar: 2, apr: 3, abr: 3, may: 4, mai: 4, jun: 5, jul: 6, aug: 7, ago: 7, sep: 8, set: 8, oct: 9, out: 9, nov: 10, dec: 11, dic: 11, dez: 11 };
+function parseFecha(s) {
+  if (!s) return null;
+  s = String(s).trim().toLowerCase().replace(/\s+/g, " ");
+  if (s.length < 6 || s.length > 48) return null;
+  let y, mo, d, h = 0, mi = 0, ap = "", m;
+  const HORA = "(?:,? (?:a las )?(\\d{1,2}):(\\d{2})(?::\\d{2})? ?([ap])?)?";
+  if ((m = new RegExp("^([a-zà-ü]{3,10})\\.? (\\d{1,2}),? (\\d{4})" + HORA).exec(s))) {
+    mo = MESES[m[1].slice(0, 3)]; d = +m[2]; y = +m[3]; h = +(m[4] || 0); mi = +(m[5] || 0); ap = m[6] || "";
+  } else if ((m = new RegExp("^(\\d{1,2}) (?:de )?([a-zà-ü]{3,10})\\.?,? (?:de )?(\\d{4})" + HORA).exec(s))) {
+    d = +m[1]; mo = MESES[m[2].slice(0, 3)]; y = +m[3]; h = +(m[4] || 0); mi = +(m[5] || 0); ap = m[6] || "";
+  } else if ((m = /^(\d{4})-(\d{2})-(\d{2})(?:[t ](\d{2}):(\d{2}))?/.exec(s))) {
+    y = +m[1]; mo = +m[2] - 1; d = +m[3]; h = +(m[4] || 0); mi = +(m[5] || 0);
+  } else if ((m = new RegExp("^(\\d{1,2})/(\\d{1,2})/(\\d{2,4})" + HORA).exec(s))) {
+    d = +m[1]; mo = +m[2] - 1; y = +m[3]; if (y < 100) y += 2000; h = +(m[4] || 0); mi = +(m[5] || 0); ap = m[6] || "";
+  } else return null;
+  if (mo === undefined || isNaN(mo) || mo < 0 || mo > 11 || d < 1 || d > 31 || y < 2010 || y > 2100 || h > 23 || mi > 59) return null;
+  if (ap === "p" && h < 12) h += 12;
+  if (ap === "a" && h === 12) h = 0;
+  const t = new Date(y, mo, d, h, mi).getTime();
+  return isNaN(t) ? null : t;
+}
+
+// ---------- textos y usuarios ----------
+// Los .json de Instagram traen los acentos rotos ("Ã¡"): esto los arregla.
+function fixTxt(s) {
+  if (typeof s !== "string") return "";
+  if (!/[Â-ô][\u0080-¿]/.test(s)) return s;
+  try {
+    const b = new Uint8Array(s.length);
+    for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); if (c > 255) return s; b[i] = c; }
+    return new TextDecoder("utf-8", { fatal: true }).decode(b);
+  } catch (e) { return s; }
+}
+const NO_USER = new Set(["p", "reel", "reels", "stories", "explore", "direct", "accounts", "about", "legal", "tv", "_u", "web", "developer"]);
+function userDeHref(h) {
+  const m = /^https?:\/\/(?:www\.)?instagram\.com\/(?:_u\/)?([A-Za-z0-9._]{1,30})\/?(?:[?#].*)?$/i.exec(String(h || "").trim());
+  if (!m) return null;
+  const u = m[1].toLowerCase();
+  return NO_USER.has(u) ? null : u;
+}
+const NO_NOMBRE = new Set(["usuario", "instagram", "the", "dj", "la", "el", "los", "las", "lo", "mr", "sr", "sra", "don", "official", "oficial", "club", "bar", "rave", "team", "shop", "store", "tienda", "fiesta", "fiestas", "producciones", "prod", "music", "musica", "música", "records", "studio", "estudio", "hola", "info"]);
+function nombrePila(t) {
+  const w = String(t || "").trim().split(/\s+/)[0] || "";
+  const limpio = w.replace(/[.,;:!¡?¿]+$/g, "");
+  if (!/^[A-Za-zÁÉÍÓÚáéíóúÑñÜü]{2,15}$/.test(limpio)) return "";
+  if (limpio.length > 3 && limpio === limpio.toUpperCase()) return "";
+  if (NO_NOMBRE.has(limpio.toLowerCase())) return "";
+  return limpio.charAt(0).toUpperCase() + limpio.slice(1);
+}
+// Charla "de SIXX": alguien escribió sixx / six (sin contar frases en inglés como "six seven")
+const RX_SIXX = /\bsixx+\b|\bsix\b(?!\s*(?:seven|7|feet|pack))/i;
+const RX_GEO = /\b(?:soy de|vivo en|estoy en|ando en)\s+(c[oó]rdoba|neuqu[eé]n|mendoza|rosario|santa fe|tucum[aá]n|salta|jujuy|chaco|corrientes|misiones|entre r[ií]os|san juan|san luis|la rioja|catamarca|santiago del estero|la pampa|r[ií]o negro|chubut|santa cruz|tierra del fuego|formosa|bariloche|montevideo|uruguay|paraguay|chile)\b/i;
+const RX_NO = /no (me )?interesa|no,? gracias|no me escrib|no me mand|dej[aá] de (escribir|mandar)|no molest/i;
+// "Quedó sin respuesta" solo si lo último que escribió fue una pregunta o un pedido (no un "dale" o un "jaja")
+const RX_PREGUNTA = /\?|cu[aá]nto|precio|valor|info|pas[aá]me|me pas[aá]s|lista|entrada|promo|d[oó]nde|direcci[oó]n|\bdire\b|c[oó]mo hago|quiero|consulta/i;
+const RX_BORRADA = /^(usuario de instagram|instagram user|usuário do instagram)$/i;
+
+// ---------- lectura de .zip (sin cargar todo en memoria) ----------
+async function abrirZip(file) {
+  const size = file.size;
+  const malo = "El archivo «" + file.name + "» no es un .zip válido.";
+  if (size < 22) throw new Error(malo);
+  const tl = Math.min(size, 65535 + 22 + 20);
+  const tail = new DataView(await file.slice(size - tl).arrayBuffer());
+  let eo = -1;
+  for (let i = tl - 22; i >= 0; i--) if (tail.getUint32(i, true) === 0x06054b50) { eo = i; break; }
+  if (eo < 0) throw new Error(malo);
+  let n = tail.getUint16(eo + 10, true), cdS = tail.getUint32(eo + 12, true), cdO = tail.getUint32(eo + 16, true);
+  if (n === 0xFFFF || cdS === 0xFFFFFFFF || cdO === 0xFFFFFFFF) { // ZIP64 (descargas grandes)
+    const lp = eo - 20;
+    if (lp >= 0 && tail.getUint32(lp, true) === 0x07064b50) {
+      const o64 = Number(tail.getBigUint64(lp + 8, true));
+      const z = new DataView(await file.slice(o64, o64 + 56).arrayBuffer());
+      if (z.getUint32(0, true) === 0x06064b50) { n = Number(z.getBigUint64(32, true)); cdS = Number(z.getBigUint64(40, true)); cdO = Number(z.getBigUint64(48, true)); }
+    }
+  }
+  const cd = new DataView(await file.slice(cdO, cdO + cdS).arrayBuffer());
+  const dec = new TextDecoder("utf-8");
+  const out = [];
+  let p = 0;
+  for (let k = 0; k < n && p + 46 <= cd.byteLength; k++) {
+    if (cd.getUint32(p, true) !== 0x02014b50) break;
+    const met = cd.getUint16(p + 10, true);
+    let cs = cd.getUint32(p + 20, true), us = cd.getUint32(p + 24, true);
+    const nl = cd.getUint16(p + 28, true), xl = cd.getUint16(p + 30, true), cl = cd.getUint16(p + 32, true);
+    let lo = cd.getUint32(p + 42, true);
+    const name = dec.decode(new Uint8Array(cd.buffer, cd.byteOffset + p + 46, nl));
+    if (cs === 0xFFFFFFFF || us === 0xFFFFFFFF || lo === 0xFFFFFFFF) {
+      let q = p + 46 + nl; const fin = q + xl;
+      while (q + 4 <= fin) {
+        const id = cd.getUint16(q, true), sz = cd.getUint16(q + 2, true);
+        if (id === 1) {
+          let r = q + 4;
+          if (us === 0xFFFFFFFF) { us = Number(cd.getBigUint64(r, true)); r += 8; }
+          if (cs === 0xFFFFFFFF) { cs = Number(cd.getBigUint64(r, true)); r += 8; }
+          if (lo === 0xFFFFFFFF) lo = Number(cd.getBigUint64(r, true));
+          break;
+        }
+        q += 4 + sz;
+      }
+    }
+    out.push({ name, met, cs, lo });
+    p += 46 + nl + xl + cl;
+  }
+  return out;
+}
+async function leerEntrada(file, e) {
+  const h = new DataView(await file.slice(e.lo, e.lo + 30).arrayBuffer());
+  if (h.getUint32(0, true) !== 0x04034b50) throw new Error("zip dañado");
+  const ini = e.lo + 30 + h.getUint16(26, true) + h.getUint16(28, true);
+  const b = file.slice(ini, ini + e.cs);
+  if (e.met === 0) return new Uint8Array(await b.arrayBuffer());
+  if (e.met === 8) { // se lee el pedazo comprimido a memoria y se descomprime desde ahí
+    const comp = await b.arrayBuffer();
+    return new Uint8Array(await new Response(new Response(comp).body.pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer());
+  }
+  throw new Error("compresión no soportada");
+}
+
+// ---------- archivos de la descarga ----------
+const RX_SEGUIDORES = /(?:^|\/)followers(?:_\d+)?\.(?:html?|json)$/i;
+const RX_SEGUIDOS = /(?:^|\/)following(?:_\d+)?\.(?:html?|json)$/i;
+const RX_MSJ = /(?:^|\/)(inbox|message_requests)\/([^\/]+)\/message_(\d+)\.(?:html?|json)$/i;
+function tipoArchivo(nombre) {
+  const n = String(nombre).replace(/\\/g, "/");
+  if (RX_SEGUIDORES.test(n)) return "s";
+  if (RX_SEGUIDOS.test(n)) return "g";
+  if (RX_MSJ.test(n)) return "m";
+  return null;
+}
+function listaHTML(txt) {
+  const doc = new DOMParser().parseFromString(txt, "text/html");
+  const out = [], vistos = new Set();
+  for (const a of doc.querySelectorAll("a[href]")) {
+    const u = userDeHref(a.getAttribute("href"));
+    if (!u || vistos.has(u)) continue;
+    vistos.add(u);
+    const box = a.closest("._a6-g,.uiBoxWhite") || (a.parentElement && a.parentElement.parentElement) || a.parentElement;
+    let ts = null;
+    if (box) for (const el of box.querySelectorAll("div,span,td")) { if (!el.children.length) { ts = parseFecha(el.textContent); if (ts) break; } }
+    out.push([u, ts]);
+  }
+  return out;
+}
+function listaJSON(txt) {
+  let j = JSON.parse(txt);
+  if (!Array.isArray(j)) { const k = Object.keys(j || {}).find(k => Array.isArray(j[k])); j = k ? j[k] : []; }
+  const out = [], vistos = new Set();
+  for (const e of j) {
+    const s = (e && e.string_list_data && e.string_list_data[0]) || {};
+    const u = String(s.value || userDeHref(s.href) || (e && e.title) || "").toLowerCase();
+    if (!/^[a-z0-9._]{1,30}$/.test(u) || vistos.has(u)) continue;
+    vistos.add(u);
+    out.push([u, s.timestamp ? s.timestamp * 1000 : null]);
+  }
+  return out;
+}
+function mensajesHTML(txt) {
+  const doc = new DOMParser().parseFromString(txt, "text/html");
+  const t = doc.querySelector("title");
+  const msgs = [];
+  for (const b of doc.querySelectorAll("._a6-g")) {
+    const sEl = b.querySelector("._a6-h");
+    if (!sEl) continue;
+    const tEl = b.querySelector("._a6-o"), xEl = b.querySelector("._a6-p");
+    msgs.push({ s: sEl.textContent.trim(), t: tEl ? parseFecha(tEl.textContent) : null, x: xEl ? xEl.textContent.replace(/\s+/g, " ").trim() : "" });
+  }
+  return { titulo: t ? t.textContent.trim() : "", msgs, part: 0 };
+}
+function mensajesJSON(txt) {
+  const j = JSON.parse(txt);
+  const msgs = (j.messages || []).map(m => {
+    const sh = m.share || {};
+    return { s: fixTxt(m.sender_name || "").trim(), t: m.timestamp_ms || null, x: [m.content, sh.link, sh.share_text, sh.original_content_owner].filter(Boolean).map(fixTxt).join(" ").replace(/\s+/g, " ").trim() };
+  });
+  return { titulo: fixTxt(j.title || "").trim(), msgs, part: Array.isArray(j.participants) ? j.participants.length : 0 };
+}
+function sumarHilo(h, r, nArch) {
+  if (r.titulo && !h.titulo) h.titulo = r.titulo;
+  if (r.part) h.part = Math.max(h.part, r.part);
+  r.msgs.forEach((m, i) => {
+    if (!m.s) return;
+    const k = m.t || -(nArch * 1e6 + i); // sin fecha: el archivo 1 y sus primeros mensajes son los más nuevos
+    const p = h.por[m.s] || (h.por[m.s] = { ultK: -Infinity, ult: null, ultTx: "", sixK: -Infinity, six: null, sixTx: "", geo: "", no: false });
+    if (k > p.ultK) { p.ultK = k; p.ult = m.t; p.ultTx = corto(m.x, 240); }
+    if (m.x) {
+      if (/[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(m.x)) p.mail = true;
+      if (/no s[eé]|capaz|quiz[aá]|tal vez|puede ser|lo veo|te aviso|te confirmo|lo pienso|depende/i.test(m.x)) p.duda = true;
+      if (/precio|cu[aá]nto|entradas?|me interesa|pasame|quiero|me sumo|alias|transfer|preventa/i.test(m.x)) p.int = true;
+      if (k > p.sixK && RX_SIXX.test(m.x)) { p.sixK = k; p.six = m.t; p.sixTx = corto(m.x, 240); }
+      if (!p.geo) { const g = RX_GEO.exec(m.x); if (g) p.geo = g[1]; }
+      if (!p.no && RX_NO.test(m.x)) p.no = true;
+    }
+    if (k > h.ultK) { h.ultK = k; h.ultS = m.s; h.ultT = m.t; }
+  });
+}
+async function procesar(files, avance) {
+  const fuentes = [];
+  for (const f of files) {
+    const nombre = f.webkitRelativePath || f.name || "";
+    if (/\.zip$/i.test(nombre) || /zip/.test(f.type || "")) {
+      for (const e of await abrirZip(f)) { const t = tipoArchivo(e.name); if (t) fuentes.push({ nombre: e.name, tipo: t, leer: () => leerEntrada(f, e) }); }
+    } else {
+      const t = tipoArchivo(nombre);
+      if (t) fuentes.push({ nombre, tipo: t, leer: () => f.text() });
+    }
+  }
+  const seg = [], sdos = [], hilos = new Map();
+  let errores = 0, hechos = 0;
+  const total = fuentes.length;
+  const dec = new TextDecoder("utf-8");
+  for (const fu of fuentes) {
+    try {
+      const r = await fu.leer();
+      const txt = typeof r === "string" ? r : dec.decode(r);
+      const json = /\.json$/i.test(fu.nombre);
+      if (fu.tipo === "s") seg.push(...(json ? listaJSON(txt) : listaHTML(txt)));
+      else if (fu.tipo === "g") sdos.push(...(json ? listaJSON(txt) : listaHTML(txt)));
+      else {
+        const m = RX_MSJ.exec(fu.nombre.replace(/\\/g, "/"));
+        const key = m[1].toLowerCase() + "/" + m[2];
+        let h = hilos.get(key);
+        if (!h) { const idm = /_(\d{6,})$/.exec(m[2]); h = { sl: m[2].replace(/_\d+$/, ""), id: idm ? idm[1] : "", req: m[1].toLowerCase() === "message_requests", titulo: "", part: 0, por: {}, ultK: -Infinity, ultS: "", ultT: null }; hilos.set(key, h); }
+        sumarHilo(h, json ? mensajesJSON(txt) : mensajesHTML(txt), +m[3]);
+      }
+    } catch (e) { errores++; }
+    hechos++;
+    if (hechos % 20 === 0 || hechos === total) { avance(hechos, total); await new Promise(r => setTimeout(r, 0)); }
+  }
+  // El dueño de la cuenta es quien aparece en más conversaciones
+  const cuenta = new Map();
+  for (const h of hilos.values()) for (const s in h.por) cuenta.set(s, (cuenta.get(s) || 0) + 1);
+  let dueno = "", max = 0;
+  for (const [s, n] of cuenta) if (n > max) { max = n; dueno = s; }
+  if (hilos.size === 1) { const h = [...hilos.values()][0]; const o = Object.keys(h.por).filter(s => s !== h.titulo); if (o.length === 1) dueno = o[0]; }
+  let exportT = 0;
+  for (const h of hilos.values()) if (h.ultT && h.ultT > exportT) exportT = h.ultT;
+  const ex = { grupos: 0, borradas: 0, noInteresa: 0, recientes: 0, sinId: 0 };
+  const chats = [];
+  for (const h of hilos.values()) {
+    const otros = Object.keys(h.por).filter(s => s !== dueno);
+    let six = null;
+    for (const s in h.por) { const p = h.por[s]; if (p.sixTx && (!six || p.sixK > six.k)) six = { k: p.sixK, t: p.six, tx: p.sixTx, s }; }
+    if (!six && (otros.length || !h.por[dueno])) continue; // no hablaron de SIXX
+    if (/^(sixx|sixx\.rave)$/i.test(h.titulo)) continue; // el chat con la cuenta de SIXX
+    if (!h.id) { ex.sinId++; continue; }
+    if (RX_BORRADA.test(h.titulo) || (otros.length === 1 && RX_BORRADA.test(otros[0]))) { ex.borradas++; continue; }
+    if (h.part > 2 || otros.length > 1 || h.titulo.indexOf(",") >= 0) { ex.grupos++; continue; }
+    const o = otros.length ? h.por[otros[0]] : null;
+    if (o && o.no) { ex.noInteresa++; continue; }
+    const yo = h.por[dueno];
+    if (yo && yo.ult && exportT && exportT - yo.ult < DIAS_RECIENTE * 864e5) { ex.recientes++; }
+    const pend = !!h.ultS && h.ultS !== dueno && !!o && (h.req || RX_PREGUNTA.test(o.ultTx));
+    const cat = o && o.geo ? "geo" : pend ? (h.req ? "req" : "pend") : (o ? "sixx" : "nunca");
+    const prev = pend && o ? { tx: o.ultTx, t: o.ult, q: "su" } : six ? { tx: six.tx, t: six.t, q: six.s === dueno ? "tu" : "su" } : { tx: h.por[dueno].ultTx, t: h.por[dueno].ult, q: "tu" };
+    chats.push({ r: o ? o.ult || 0 : 0, mail: !!(o && o.mail), duda: !!(o && o.duda), int: !!(o && o.int), sl: h.sl, id: h.id, t: h.titulo || "(sin nombre)", n: nombrePila(h.titulo), c: cat, p: corto(prev.tx, 200), pt: prev.t || 0, pq: prev.q, g: o ? o.geo : "", k: pend || !six ? h.ultK : six.k });
+  }
+  const orden = { pend: 0, req: 0, sixx: 1, nunca: 2, geo: 3 };
+  chats.sort((a, b) => (orden[a.c] - orden[b.c]) || (b.k - a.k));
+  const limpiar = arr => {
+    const v = new Set();
+    const u = arr.filter(e => e[0] !== "sixx.rave" && !v.has(e[0]) && v.add(e[0]));
+    if (u.length && u.every(e => e[1])) u.sort((a, b) => b[1] - a[1]); // si falta alguna fecha, queda el orden de Instagram (más nuevo primero)
+    return u.map(e => [e[0], e[1] || 0]);
+  };
+  return { v: 1, cargado: Date.now(), dueno, c: chats, s: limpiar(seg), g: limpiar(sdos), info: { archivos: total, hilos: hilos.size, errores, ex } };
+}
+
+// ---------- estado ----------
+function copiar(t){const f=()=>{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove()};navigator.clipboard?navigator.clipboard.writeText(t).catch(f):f()}
+const EST=["Nuevo","Le escribí","Me contestó","Le pasé info","Interesado","Compró","No le interesa"];
+let datos=lee("datos",null), F=lee("fichas",{})||{}, P=[], vista="hoy", q="", fe="", max=30, abierta="", sn="", orden="puntos";
+let C=Object.assign({yo:lee("nombre",""),evento:"",link:"",alias:"",
+ m0:"¡Hola {nombre}! ¿Cómo estás? 💙 Soy {yo}, de SIXX. Se viene {evento} y tenemos promos activas. ¿Te paso la info?",
+ m0b:"¡Hola {nombre}! Soy {yo}, de SIXX 👽 ¿Te gusta la electrónica? Se viene {evento}, ¿querés que te cuente?",
+ m0c:"¡Hola {nombre}! Soy {yo}, de SIXX. Estoy armando la gente para {evento}, ¿ya tenés plan para esa fecha?",ap:"m0",
+ m1:"¡Genial {nombre}! Te cuento de {evento}. Podés sacar la entrada por transferencia (sin costo de servicio) al alias {alias}, o por Venti: {link}",
+ m2:"¡Hola {nombre}! Te escribo de nuevo por {evento}. ¿Te quedó alguna duda? ¿Venís con alguien?"},lee("conf",{}));
+const hoy=()=>new Date().toLocaleDateString("sv");
+const enDias=n=>new Date(Date.now()+n*864e5).toLocaleDateString("sv");
+const clave=s=>String(s||"").toLowerCase().replace(/[^a-z0-9]/g,"");
+function armar(){
+ P=[];if(!datos)return;
+ const seg=new Set(datos.s.map(e=>e[0])),sig=new Set(datos.g.map(e=>e[0])),us=new Map(),idx=new Map(),usados=new Set(),viejos=lee("hechos",{})||{};
+ new Set([...seg,...sig]).forEach(u=>{const k=clave(u);us.set(k,us.has(k)?null:u)});
+ for(const c of datos.c){const k="c:"+c.id,u=((F[k]||{}).usuario||us.get(clave(c.sl))||us.get(clave(c.t))||"").replace("@","").toLowerCase();
+  if(u){usados.add(u);idx.set(u,k)}
+  P.push({k,u,id:c.id,nom:c.t,n:c.n,chat:c,seg:seg.has(u),sig:sig.has(u)})}
+ new Set([...seg,...sig]).forEach(u=>{if(!usados.has(u))P.push({k:"u:"+u,u,nom:"@"+u,n:"",seg:seg.has(u),sig:sig.has(u)})});
+ // lo anotado en la ficha de seguidor pasa a la del chat cuando quedan unidas
+ for(const [u,k] of idx)if(F["u:"+u]&&!F[k]){F[k]=F["u:"+u]}
+ for(const p of P)if(!F[p.k]&&viejos[p.k]===1)F[p.k]={e:1};
+ const fs=new Map([...datos.g,...datos.s]);
+ for(const p of P){p.r=Math.random();p.t=(p.chat&&(p.chat.u||p.chat.pt))||fs.get(p.u)||0}
+ for(const p of P){const f=F[p.k];if(f&&f.e===1&&p.chat&&f.at&&p.chat.r>f.at)f.e=2}
+ guarda("fichas",F);
+}
+const SN={si:["Me siguen",p=>p.seg],no:["No me siguen",p=>!!p.u&&!p.seg],sinu:["Falta usuario",p=>!p.u],mail:["Dejaron su mail",p=>p.chat&&p.chat.mail],duda:["En duda",p=>p.chat&&p.chat.duda&&estado(p)<5],int:["Mostraron interés",p=>estado(p)===4||p.chat&&p.chat.int&&estado(p)<5],mudo:["Nunca contestaron",p=>estado(p)===1&&(!p.chat||p.chat.c==="nunca")]};
+const ORD={puntos:["Mayor puntaje",(a,b)=>puntos(b)-puntos(a)],nuevo:["Más reciente",(a,b)=>b.t-a.t],viejo:["Más antiguo",(a,b)=>(a.t||9e15)-(b.t||9e15)],azar:["Aleatorio",(a,b)=>a.r-b.r]};
+const motivo=p=>[estado(p)===4?"mostró interés":"",ficha(p).eventos?"ya fue a eventos":"",p.chat&&p.chat.int?"preguntó o pidió info":"",p.chat&&p.chat.duda?"quedó en duda":"",p.chat&&p.chat.mail?"dejó su mail":"",p.chat&&p.chat.c!=="nunca"?"ya charlaron":""].filter(Boolean).join(", ");
+const ficha=p=>F[p.k]||{};
+const plano=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+// usuarios de tus listas que se parecen al nombre del chat
+function parecidos(p){const t=plano(p.nom).split(/[^a-z0-9]+/).filter(x=>x.length>2);
+ return P.filter(x=>!x.id&&x.u).map(x=>{const h=t.filter(w=>clave(x.u).includes(w));return[x.u,h.join("").length,h.length]}).filter(c=>c[2]>1||c[1]>4).sort((a,b)=>b[1]-a[1]).slice(0,3).map(c=>c[0])}
+const estado=p=>ficha(p).e!=null?ficha(p).e:(p.chat&&p.chat.c!=="nunca"?2:p.chat?1:0);
+function puntos(p){const f=ficha(p),e=estado(p);if(e===6)return 0;
+ return Math.min(100,[5,10,35,45,70,80][e]+(f.eventos?20:0)+(p.chat?10:0)+(p.seg&&p.sig?10:0)-(p.chat&&p.chat.c==="geo"?15:0))}
+const vencido=p=>ficha(p).sig&&ficha(p).sig<=hoy()&&estado(p)<5;
+const pend=p=>p.chat&&(p.chat.c==="pend"||p.chat.c==="req")&&estado(p)<5&&(ficha(p).e==null||p.chat.r>ficha(p).at);
+const prio=p=>pend(p)?4:vencido(p)?3:p.chat&&p.chat.c!=="nunca"&&estado(p)<5?2:p.chat&&estado(p)<5?1:estado(p)===0&&p.seg&&p.sig?1:0;
+function lista(){
+ let l=P.filter(p=>{const f=ficha(p),e=estado(p);
+  if(q&&!(p.nom+" "+p.u+" "+[f.zona,f.gustos,f.eventos,f.notas].join(" ")).toLowerCase().includes(q.toLowerCase()))return false;
+  if(fe!==""&&e!==+fe)return false;
+  if(vista==="hoy")return e!==6&&prio(p)>0&&!(f.sig&&f.sig>hoy());
+  if(sn)return SN[sn][1](p);
+  if(vista==="rec")return e<5&&!(f.sig&&f.sig>hoy())&&!!motivo(p);
+  if(vista==="cartera")return !!F[p.k]||!!p.chat;
+  return true});
+ return l.sort((a,b)=>(vista==="hoy"&&orden==="puntos"?prio(b)-prio(a):0)||ORD[orden][1](a,b))}
+const texto=p=>{const e=estado(p),f=ficha(p);let t=e===0?C[C.ap]:e===2?C.m1:e===1&&!f.sig?C[C.ap]:C.m2;
+ if(!C.yo)t=t.replace(/Soy \{yo\}(, de SIXX)?/g,"Somos de SIXX");
+ if(!C.alias)t=t.replace(/ al alias \{alias\}/g,"");
+ if(!C.link)t=t.replace(/,? o por Venti: \{link\}/g,"");
+ const v={nombre:p.n||"",yo:C.yo,evento:C.evento||"la próxima fecha",link:C.link,alias:C.alias};
+ t=t.replace(/\{(\w+)\}/g,(x,k)=>v[k]||x).replace(/[^.!?\n]*\{\w+\}[^.!?\n]*[.!?]?/g,"");
+ return t.replace(/ +([!,.])/g,"$1").replace(/ {2,}/g," ").trim()};
+const campo=(id,t,v,tipo)=>'<label class="lbl">'+t+'<input data-f="'+id+'" type="'+(tipo||"text")+'" value="'+esc(v||"")+'"></label>';
+function tarjeta(p){const f=ficha(p),e=estado(p),ab=abierta===p.k;
+ return '<div class="card" data-k="'+esc(p.k)+'"><div class="user">'+esc(p.nom)+'</div><div class="meta">'+puntos(p)+' pts · '+EST[e]+(pend(p)?' · <b>sin responder</b>':'')+(vencido(p)?' · <b>seguimiento hoy</b>':'')+' · <span class="badge '+(!p.u?'">Falta usuario':p.seg?'b-mutuo">Te sigue':'b-pend">No te sigue')+'</span>'+(f.zona?' · '+esc(f.zona):'')+'</div>'+
+ (vista==="rec"?'<div class="chico">Por qué: '+motivo(p)+'</div>':'')+
+ (p.chat&&p.chat.p?'<div class="prev">'+esc(p.chat.p)+'</div>':'')+
+ '<select data-f="e">'+EST.map((n,i)=>'<option value="'+i+'"'+(i===e?" selected":"")+'>'+n+'</option>').join("")+'</select>'+
+ ''+
+ (p.u?'<a class="btn ok" data-a="ir" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/'+esc(p.u)+'/">Copiar mensaje y abrir perfil</a>':parecidos(p).map(u=>'<div class="meta">¿Es @'+esc(u)+'? <a class="mini" target="_blank" rel="noopener" href="https://www.instagram.com/'+esc(u)+'/">Ver perfil</a> <button class="mini" data-a="es" data-u="'+esc(u)+'">Sí, es</button></div>').join("")+'<a class="btn ok" data-a="chat" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/direct/t/'+esc(p.id)+'/">Copiar mensaje y abrir chat</a><a class="btn skip" data-a="nom" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/">Copiar nombre para buscar su perfil</a><label class="lbl">Pegá acá su usuario<input type="text" data-f="usuario" autocapitalize="none"></label>')+'<button class="mini" data-a="ficha">'+(ab?"Cerrar ficha":"Anotar / ver ficha")+'</button>'+
+ (ab?campo("zona","Zona",f.zona)+campo("gustos","Gustos musicales",f.gustos)+campo("eventos","Eventos a los que fue",f.eventos)+campo("sig","Volver a escribirle",f.sig,"date")+campo("usuario","Usuario de Instagram (para unir fichas)",f.usuario||p.u)+'<label class="lbl">Notas<textarea data-f="notas">'+esc(f.notas||"")+'</textarea></label>':'')+'</div>'}
+function pintarLista(){const l=lista();$("res").innerHTML='<div class="bar"><span>'+l.length+' personas</span><span>Primeros contactos hoy: '+(+lee(hoyK(),0)||0)+'</span></div>'+l.slice(0,max).map(tarjeta).join("")+(l.length>max?'<button class="btn skip" data-a="mas">Ver más</button>':"")}
+function principal(){
+ if(!datos)return inicio();
+ app.innerHTML='<div class="tabs">'+[["hoy","Hoy"],["rec","Sugeridos"],["cartera","Cartera"],["todos","Todos"],["num","Números"],["aj","Ajustes"]].map(v=>'<button class="tab'+(v[0]===vista?" on":"")+'" data-v="'+v[0]+'">'+v[1]+'</button>').join("")+'</div><div id="res"></div>';
+ app.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{vista=b.dataset.v;max=30;principal()});
+ if(vista==="aj")return ajustes();
+ if(vista==="num")return numeros();
+ $("res").insertAdjacentHTML("beforebegin",'<input type="text" id="q" placeholder="Buscar nombre, zona, gusto, evento…" value="'+esc(q)+'"><select id="fe"><option value="">Todos los estados</option>'+EST.map((n,i)=>'<option value="'+i+'"'+(String(i)===fe?" selected":"")+'>'+n+'</option>').join("")+'</select>');
+ $("fe").insertAdjacentHTML("afterend",'<select id="sn"><option value="">Cualquier señal</option>'+Object.keys(SN).map(k=>'<option value="'+k+'"'+(k===sn?" selected":"")+'>'+SN[k][0]+'</option>').join("")+'</select><select id="or">'+Object.keys(ORD).map(k=>'<option value="'+k+'"'+(k===orden?" selected":"")+'>Orden: '+ORD[k][0]+'</option>').join("")+'</select>');
+ $("sn").onchange=ev=>{sn=ev.target.value;max=30;pintarLista()};$("or").onchange=ev=>{orden=ev.target.value;pintarLista()};
+ $("q").oninput=ev=>{q=ev.target.value;pintarLista()};$("fe").onchange=ev=>{fe=ev.target.value;pintarLista()};pintarLista()}
+app.addEventListener("click",ev=>{const a=ev.target.dataset.a;if(!a)return;
+ if(a==="mas"){max+=30;return pintarLista()}
+ const k=ev.target.closest("[data-k]").dataset.k,p=P.find(x=>x.k===k);
+ if(a==="ficha"){abierta=abierta===k?"":k;return pintarLista()}
+ if(a==="es"){(F[k]=F[k]||{}).usuario=ev.target.dataset.u;guarda("fichas",F);armar();return pintarLista()}
+ if(a==="nom"){copiar(p.nom);return}
+ const msg=texto(p);
+ copiar(msg);
+ const f=F[k]=F[k]||{},e=estado(p);
+ if(e===0){f.v=C.ap;f.e=1;sumar(hoyK())}else f.e=e===2?3:e;
+ f.sig=enDias(2);f.at=Date.now();guarda("fichas",F);setTimeout(pintarLista,400)});
+app.addEventListener("change",ev=>{const c=ev.target.dataset.f;if(!c)return;
+ const k=ev.target.closest("[data-k]").dataset.k,f=F[k]=F[k]||{};
+ f[c]=c==="e"?+ev.target.value:c==="usuario"?ev.target.value.trim().replace(/^.*instagram\.com\//i,"").replace(/[@\s]|[\/?].*$/g,"").toLowerCase():ev.target.value;
+ if(!guarda("fichas",F))alert("No se pudo guardar: exportá un respaldo.");
+ if(c==="usuario"){armar();pintarLista()}else if(c==="e")pintarLista()});
+function numeros(){const n=i=>P.filter(p=>{const e=estado(p);return e>=i&&e<6}).length,a=n(1);
+ $("res").innerHTML='<div class="card"><div class="paso">Tu embudo</div><ul class="res">'+[1,2,3,4,5].map(i=>'<li>'+EST[i]+' o más <b>'+n(i)+(a?' · '+(n(i)*100/a).toFixed(1)+'%':'')+'</b></li>').join("")+'</ul><div class="chico">Porcentajes sobre las personas a las que ya escribiste. Quienes marcaste «No le interesa» no se cuentan.</div></div><div class="card"><div class="paso">Respuestas por apertura</div><ul class="res">'+[["m0","A"],["m0b","B"],["m0c","C"]].map(o=>{const l=P.filter(p=>ficha(p).v===o[0]),r=l.filter(p=>{const e=estado(p);return e>=2&&e<=6}).length;return '<li>Apertura '+o[1]+' <b>'+r+' de '+l.length+'</b></li>'}).join("")+'</ul></div>'}
+function ajustes(){const L={yo:"Tu nombre",evento:"Evento (ej: SIXX del sábado…)",link:"Link de Venti",alias:"Alias para transferencia",m0:"Apertura A",m0b:"Apertura B",m0c:"Apertura C",m1:"Mensaje 2: info y pago",m2:"Mensaje 3: seguimiento"};
+ $("res").innerHTML='<div class="card">'+'<label class="lbl">Apertura que vas a usar<select id="c_ap">'+[["m0","A"],["m0b","B"],["m0c","C"]].map(o=>'<option value="'+o[0]+'"'+(C.ap===o[0]?" selected":"")+'>Apertura '+o[1]+'</option>').join("")+'</select></label>'+Object.keys(L).map(k=>'<label class="lbl">'+L[k]+(k[0]==="m"?'<textarea id="c_'+k+'">'+esc(C[k])+'</textarea>':'<input type="text" id="c_'+k+'" value="'+esc(C[k])+'">')+'</label>').join("")+
+ '<button class="btn ok" id="gn">Guardar</button><button class="btn skip" id="ex">Exportar respaldo</button><label class="btn skip">Importar respaldo<input class="vh" type="file" id="im" accept=".json"></label><button class="btn link" id="ot">Cargar otra descarga de Instagram</button><button class="btn link" id="bo">Borrar mis datos de este dispositivo</button><div class="chico">El respaldo incluye datos y fragmentos de chats: no lo compartas.</div></div>';
+ $("bo").onclick=()=>{if(!confirm("¿Borrar chats, fichas y ajustes de este dispositivo?"))return;borraTodo();location.reload()};
+ $("gn").onclick=()=>{for(const k in L)C[k]=$("c_"+k).value.trim();C.ap=$("c_ap").value;guarda("conf",C);vista="hoy";principal()};
+ $("ot").onclick=()=>inicio();
+ $("ex").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({datos,F,C})],{type:"application/json"}));a.download="sixx-respaldo-"+hoy()+".json";a.click()};
+ $("im").onchange=async ev=>{try{const r=JSON.parse(await ev.target.files[0].text());if(!r.datos||!r.F)throw 0;if(!confirm("Esto reemplaza lo que hay en este dispositivo. ¿Seguir?"))return;datos=r.datos;F=r.F;C=Object.assign(C,r.C);guarda("datos",datos);guarda("fichas",F);guarda("conf",C);armar();vista="hoy";principal()}catch(e){alert("Ese archivo no es un respaldo válido.")}}}
+function inicio(err){
+ app.innerHTML='<div class="card"><div class="paso">Cargá tu descarga de Instagram</div><div class="meta">El .zip con «Seguidores y seguidos» y «Mensajes». Se procesa en este dispositivo: tus chats no se suben a ningún lado.</div><details><summary>¿Cómo pido la descarga?</summary><ol><li>En Instagram: menú → Centro de cuentas.</li><li>Tu información y permisos → Exportar (o Descargar) tu información.</li><li>Elegí «Seguidores y seguidos» y «Mensajes».</li><li>Fechas: desde el principio. Formato: JSON. Calidad: baja.</li><li>Cuando esté lista, bajá el .zip y cargalo acá.</li></ol></details><label class="btn ok">Elegir el .zip<input id="zip" class="vh" type="file" accept=".zip" multiple></label><label class="btn skip">Importar respaldo<input id="im0" class="vh" type="file" accept=".json"></label>'+(err?'<div class="err">'+esc(err)+'</div>':'')+(datos?'<button class="btn link" id="vo">Volver</button>':'')+'</div>';
+ if($("vo"))$("vo").onclick=principal;
+ $("zip").onchange=ev=>cargar([...ev.target.files]);
+ $("im0").onchange=async ev=>{try{const r=JSON.parse(await ev.target.files[0].text());datos=r.datos;F=r.F||{};C=Object.assign(C,r.C);guarda("datos",datos);guarda("fichas",F);guarda("conf",C);armar();principal()}catch(e){inicio("Respaldo no válido.")}}}
+async function cargar(files){
+ app.innerHTML='<div class="card"><div class="meta" id="pt">Leyendo…</div></div>';
+ try{const d=await procesar(files,(a,b)=>{$("pt").textContent="Leyendo "+a+" de "+b+" archivos…"});
+  if(!d.s.length&&!d.g.length&&!d.c.length)throw new Error("No encontré seguidores ni chats en ese archivo.");
+  datos=d;const ok=guarda("datos",d);armar();vista="hoy";principal();if(!ok)alert("No entró en la memoria del navegador: vas a tener que cargar el .zip otra vez.")
+ }catch(e){inicio(e.message||String(e))}}
+armar();principal();
+</script></body></html>
